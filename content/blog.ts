@@ -457,10 +457,10 @@ export const posts: Article[] = [
   post({
     slug: "payoneer-vs-direct-bank-transfer",
     publishedAt: "2026-11-19",
-    title: "Payoneer vs Direct Bank Transfer",
+    title: "Upwork $0.99 Direct to Local Bank vs Payoneer Fee Calculator",
     description:
-      "Compare a percentage withdrawal such as Payoneer with Upwork's flat $0.99 local-bank fee before you decide which route to model.",
-    h1: "How should freelancers compare Payoneer with a direct bank transfer?",
+      "Compare Upwork's flat $0.99 Direct to Local Bank withdrawal fee against Payoneer's 2% withdrawal charge in PKR using the RealGigPay fee calculator.",
+    h1: "Upwork $0.99 Direct to Local Bank vs Payoneer Fee Calculator Guide",
     excerpt: "One route is usually a percentage. The other can be a flat fee. They are not interchangeable lines in a spreadsheet.",
     directAnswer:
       "Payoneer-style bank withdrawals are priced as a percentage of the amount you send, and Payoneer's public range is about 1.2% to 4% depending on the corridor. Upwork's Direct to Local Bank is documented as a $0.99 flat fee. A fair comparison uses the same order, the same platform fee, and then only the payout fee you would actually pay. RealGigPay lets you type the percentage, switch on the flat dollar fee, and read both results in PKR.",
