@@ -29,13 +29,13 @@ export const site = {
   name: "RealGigPay",
   productName: "RealGigPay",
   description:
-    "Estimate what you keep from a Fiverr or Upwork order after platform and withdrawal fees. Add your own currency rate if you want a local figure. Not a bank quote or tax advice.",
+    "RealGigPay is a free Fiverr, Upwork, Payoneer, Wise, and YouTube fee calculator. Estimate what you keep from a freelance order after platform and withdrawal fees.",
   url: resolveSiteUrl(),
   locale: "en_US" as const,
   language: "en",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "ibrahimraju347@gmail.com",
   published: "2026-11-17",
-  updated: "2026-11-19",
+  updated: "2026-11-29",
   social: {
     x: process.env.NEXT_PUBLIC_SOCIAL_X || "https://x.com/LearnTeach12",
     xHandle: "@LearnTeach12",

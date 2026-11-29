@@ -6,8 +6,8 @@ import { absoluteUrl } from "@/config/site";
 export const dynamic = "force-static";
 
 const staticPages = [
-  // "/" gained a guides hub section on 2026-11-27; other dates reflect real content changes only.
-  { path: "/", updatedAt: "2026-11-27", priority: 1.0 },
+  // "/" updated on 2026-11-29 with RealGigPay entity definition and guides hub; other dates reflect real content changes only.
+  { path: "/", updatedAt: "2026-11-29", priority: 1.0 },
   { path: "/guides", updatedAt: "2026-11-17", priority: 0.7 },
   { path: "/tax-guide", updatedAt: "2026-11-17", priority: 0.7 },
   { path: "/blog", updatedAt: "2026-11-17", priority: 0.6 },

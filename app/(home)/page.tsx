@@ -21,7 +21,7 @@ export const revalidate = 1800;
 export const metadata: Metadata = buildMetadata({
   title: "Fiverr & Upwork Fee Calculator — Take-Home Pay",
   description:
-    "Estimate what you keep from a Fiverr or Upwork order after platform and withdrawal fees. Open the calculator for the marketplace you use.",
+    "RealGigPay is a free Fiverr, Upwork, Payoneer, Wise, and YouTube fee calculator. Estimate your real freelance take-home pay after platform and withdrawal fees.",
   path: "/",
 });
 

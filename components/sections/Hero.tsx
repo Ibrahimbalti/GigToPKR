@@ -51,16 +51,16 @@ export async function Hero() {
       <div>
         <p className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white px-3 py-1 text-sm font-semibold text-navy shadow-[var(--shadow)]">
           <BadgeCheck aria-hidden className="size-4 text-brand" />
-          Built for freelancers
+          RealGigPay · Built for freelancers
         </p>
         <h1 className="mt-5 max-w-[14em] text-[clamp(2.15rem,3.5vw,3.25rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
-          Fiverr &amp; Upwork Fee Calculator — Know What You Keep After Fees
+          RealGigPay: Fiverr &amp; Upwork Fee Calculator — Know What You Keep After Fees
         </h1>
         <p className="text-gradient mt-3 text-[clamp(1.15rem,2vw,1.5rem)] font-semibold tracking-[-0.02em]">
           Your Freelance Income, Simplified.
         </p>
         <p className="mt-4 max-w-xl text-base leading-7 text-muted sm:text-[17px]">
-          Estimate a Fiverr or Upwork order after the platform fee and a withdrawal charge. Each marketplace has its own calculator.
+          RealGigPay is a free freelance fee calculator that estimates what you keep from a Fiverr, Upwork, Payoneer, Wise, or YouTube order after platform commissions and withdrawal charges.
         </p>
         <div className="platform-rotator mt-5">
           <p className="sr-only">Calculators for Fiverr, Upwork, and YouTube.</p>

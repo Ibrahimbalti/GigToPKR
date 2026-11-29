@@ -3,6 +3,11 @@ import type { ContentSection, Faq } from "@/types/content";
 
 export const homeFaqs: Faq[] = [
   {
+    question: "What is RealGigPay?",
+    answer:
+      "RealGigPay (realgigpay.com) is an independent, free online freelance fee calculator and guide platform. It helps freelancers and creators estimate their real take-home pay from Fiverr, Upwork, Payoneer, Wise, and YouTube after platform commissions, withdrawal fees, currency conversion, and optional tax set-asides.",
+  },
+  {
     question: "How do I calculate Fiverr earnings?",
     answer:
       "Open the Fiverr calculator, enter the order, and leave the platform fee at 20% or type another percentage. It then subtracts the withdrawal percentage in the form, which starts at 2%. The result stays in the order currency unless you type your own rate.",
@@ -55,6 +60,17 @@ export const homeFaqs: Faq[] = [
 ];
 
 export const homeArticle: ContentSection[] = [
+  {
+    id: "what-is-realgigpay",
+    heading: "What is RealGigPay and how does it work?",
+    level: 2,
+    blocks: [
+      {
+        type: "p",
+        text: "RealGigPay (realgigpay.com) is a free web-based freelance fee and take-home pay calculator built for independent workers on Fiverr, Upwork, Payoneer, Wise, and YouTube. Unlike payout apps or delivery platforms with similar names, RealGigPay does not hold money or process payments—it gives freelancers a transparent, step-by-step breakdown from gross client order amount to estimated net bank deposit.",
+      },
+    ],
+  },
   {
     id: "platform-fees",
     heading: "How marketplace fees and withdrawals change a freelance order",

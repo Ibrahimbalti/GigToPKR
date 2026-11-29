@@ -8,12 +8,21 @@ function organization() {
     "@type": "Organization",
     "@id": `${site.url}/#organization`,
     name: site.name,
+    alternateName: "RealGigPay Freelance Fee Calculator",
     url: site.url,
     logo: {
       "@type": "ImageObject",
       url: absoluteUrl("/realgigpay-logo.png"),
     },
     description: site.description,
+    knowsAbout: [
+      "Fiverr fee calculation",
+      "Upwork freelancer service fees",
+      "Payoneer withdrawal fees",
+      "Wise transfer fees",
+      "YouTube RPM and CPM earnings calculation",
+      "Freelance take-home pay estimation",
+    ],
     email: site.contactEmail || undefined,
     sameAs: sameAs.length > 0 ? sameAs : undefined,
   };
@@ -30,7 +39,9 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": `${site.url}/#website`,
     name: site.productName,
+    alternateName: "RealGigPay — Fiverr & Upwork Fee Calculator",
     url: site.url,
     description: site.description,
     inLanguage: "en",
