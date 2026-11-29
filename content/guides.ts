@@ -19,10 +19,10 @@ function guide(
 export const guides: Article[] = [
   guide({
     slug: "fiverr-fees",
-    title: "Fiverr Fees Explained",
+    title: "Fiverr Fees Explained: 20% Seller Commission & Payout Charges",
     description:
-      "See which Fiverr fee comes out of a freelancer's order, which fee the client pays, and what this calculator assumes.",
-    h1: "What fees do Fiverr freelancers pay?",
+      "See how Fiverr's 20% seller commission (80% earnings share), buyer service fee, Early Payout, and Payoneer or Fiverr Revenue Card withdrawal charges work.",
+    h1: "Fiverr Fees Explained: 20% Seller Commission, Buyer Fee & Payout Charges",
     excerpt:
       "Fiverr's help center says freelancers earn 80% of the purchase amount. The client pays a separate service fee.",
     directAnswer:
@@ -107,10 +107,10 @@ export const guides: Article[] = [
   }),
   guide({
     slug: "fiverr-withdrawal",
-    title: "How to Withdraw Fiverr Earnings",
+    title: "How to Withdraw Money from Fiverr: Bank Transfer & Payoneer Fees",
     description:
-      "Separate Fiverr's commission from clearing time and the withdrawal charge that happens after earnings become available.",
-    h1: "How do Fiverr withdrawals work?",
+      "Learn how to withdraw money from Fiverr after the 14-day clearing period, compare Payoneer and bank transfer withdrawal fees, and check your exchange rate.",
+    h1: "How to Withdraw Money from Fiverr: Bank Transfer, Payoneer & Clearing",
     excerpt:
       "Clearing time, the payout method, and the provider's fee are three different steps after the Fiverr commission.",
     directAnswer:
@@ -339,10 +339,10 @@ export const guides: Article[] = [
   }),
   guide({
     slug: "upwork-fees",
-    title: "Upwork Fees Explained",
+    title: "Upwork Fees & Pricing Explained: How Much Does Upwork Cost (0%–15%)",
     description:
-      "Upwork publishes a 0% to 15% freelancer service fee that is fixed per contract. This calculator assumes 10%.",
-    h1: "How much does Upwork charge freelancers?",
+      "See how Upwork pricing and the 0% to 15% freelancer service fee work on fixed-price and hourly contracts, plus $0.99 bank withdrawal and payout costs.",
+    h1: "Upwork Fees & Pricing Explained: How Much Does Upwork Cost Freelancers?",
     excerpt:
       "Upwork displays a contract-specific service fee. Review the percentage shown for your contract before accepting it; withdrawal and currency-conversion costs are separate.",
     directAnswer:
@@ -411,10 +411,10 @@ export const guides: Article[] = [
   }),
   guide({
     slug: "upwork-withdrawal",
-    title: "How to Withdraw Upwork Earnings",
+    title: "How to Withdraw Upwork Earnings: Payout Fees & Local Bank Timing",
     description:
-      "Review the withdrawal methods on your account and compare their fees, timing, currency, and destination requirements.",
-    h1: "How do Upwork withdrawals work?",
+      "Step-by-step guide to Upwork withdrawals: compare the $0.99 Direct to Local Bank fee with Payoneer percentage charges, processing time, and exchange rates.",
+    h1: "How to Withdraw Upwork Earnings: Payout Fees, Methods & Bank Timing",
     excerpt:
       "Local-bank withdrawal pricing and a Payoneer percentage are different products. Do not treat them as the same fee.",
     directAnswer:
@@ -541,10 +541,10 @@ export const guides: Article[] = [
   }),
   guide({
     slug: "upwork-payment-methods",
-    title: "Upwork Payment Methods",
+    title: "Upwork Payment & Payout Methods: Local Bank ($0.99) vs Payoneer",
     description:
-      "Compare the withdrawal methods shown on your Upwork account, including their fees, timing, and destination requirements.",
-    h1: "How can I receive Upwork payments?",
+      "Compare Upwork payment and payout methods for freelancers, including $0.99 Direct to Local Bank, Payoneer, Wise, wire transfers, and currency fees.",
+    h1: "Upwork Payment & Payout Methods: Direct to Local Bank ($0.99) vs Payoneer",
     excerpt:
       "Local bank and Payoneer solve different problems. The fee, the name on the account, and the currency all change the result.",
     directAnswer:
@@ -599,10 +599,10 @@ export const guides: Article[] = [
   }),
   guide({
     slug: "payoneer-fees",
-    title: "Payoneer Fees Explained",
+    title: "Payoneer Fees: Bank Withdrawal & Currency Conversion Fee (1.2%–4%)",
     description:
-      "Payoneer's public pricing lists a bank-withdrawal range. The calculator's 2% line sits inside that range and is still not your quote.",
-    h1: "How much does Payoneer charge freelancers?",
+      "Breakdown of Payoneer fees for freelancers: 1.2% to 4% bank withdrawal fee, currency conversion fee, USD withdrawal rate, and fee calculator comparison.",
+    h1: "Payoneer Fees Explained: Bank Withdrawal & Currency Conversion Fee (1.2%–4%)",
     excerpt:
       "The fee that counts is the one Payoneer shows before you confirm. Public pricing is only a range.",
     directAnswer:
@@ -670,10 +670,10 @@ export const guides: Article[] = [
   }),
   guide({
     slug: "payoneer-withdrawal-charges",
-    title: "Payoneer Withdrawal Charges",
+    title: "Payoneer USD Withdrawal Fee, Minimum Amount & Exchange Rate Charges",
     description:
-      "A practical checklist for the fee, rate, destination currency, and bank credit on a Payoneer withdrawal.",
-    h1: "What should I check before a Payoneer withdrawal?",
+      "Check Payoneer USD withdrawal fees, minimum withdrawal amounts, exchange-rate margins, and bank transfer charges before withdrawing freelance earnings.",
+    h1: "Payoneer USD Withdrawal Fee, Minimum Withdrawal Amount & Bank Charges",
     excerpt:
       "The confirmation screen is the quote. A calculator can only rehearse the arithmetic.",
     directAnswer:

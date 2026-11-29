@@ -154,10 +154,10 @@ export const posts: Article[] = [
   }),
   post({
     slug: "how-to-receive-international-payments",
-    title: "How to Receive International Payments",
+    title: "How Freelancers Receive International Payments (Bank, Wise, Payoneer)",
     description:
-      "A clear path from a foreign client or marketplace to your bank, without assuming one provider works for everyone.",
-    h1: "How can freelancers receive international payments?",
+      "Practical guide on how freelancers receive international payments from Fiverr, Upwork, and direct clients via Wise, Payoneer, and local bank transfers.",
+    h1: "How Freelancers Can Receive International Payments (Wise, Payoneer & Bank)",
     excerpt:
       "Marketplace balance, payout provider, and bank credit are three steps. Each one can charge you.",
     directAnswer:
@@ -279,10 +279,10 @@ export const posts: Article[] = [
   post({
     slug: "how-to-withdraw-from-fiverr-to-a-bank",
     publishedAt: "2026-11-19",
-    title: "Withdraw Fiverr Earnings to Your Bank",
+    title: "How to Withdraw Money from Fiverr to Your Bank (Fees & Rate Guide)",
     description:
-      "Follow a cleared Fiverr balance to your bank, and read the withdrawal fee on the confirmation screen before you accept it.",
-    h1: "How do you withdraw Fiverr earnings to your bank?",
+      "Step-by-step guide on how to withdraw money from Fiverr to a local bank account via Payoneer or direct transfer, including the 20% fee and exchange rate.",
+    h1: "How to Withdraw Money from Fiverr to Your Bank Account (Step-by-Step)",
     excerpt: "Clearance, a payout method, and the fee on the confirmation screen are three different steps.",
     directAnswer:
       "Wait until Fiverr marks the order as cleared, open the withdrawal methods on your account, and choose a method available for your destination. Fees, processing times, and conversion vary. Use the amount shown on the confirmation screen rather than assuming a fixed percentage. RealGigPay estimates a result; it does not move money.",
