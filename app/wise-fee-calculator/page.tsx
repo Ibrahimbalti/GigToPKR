@@ -15,9 +15,9 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { faqSchema, webApplicationSchema } from "@/lib/seo/schema";
 
 const path = "/wise-fee-calculator";
-const title = "Wise Transfer Fee Calculator — USD to PKR for Freelancers";
+const title = "Wise Fee Calculator — Estimate Transfer Fees & Exchange Rate";
 const description =
-  "Calculate Wise transfer fees from USD to PKR, INR, EUR, or GBP for freelancers. Compare bank transfer vs card fees and see exact recipient take-home pay.";
+  "Calculate Wise transfer fees and see how much your recipient gets in PKR, INR, or other currencies. Free tool for freelancers.";
 
 export const metadata: Metadata = buildMetadata({
   title,
@@ -139,7 +139,7 @@ export default function WiseFeeCalculatorPage() {
         <PageHeader
           compact
           eyebrow="International transfer estimate"
-          title="Wise Transfer Fee Calculator (USD to PKR for Freelancers)"
+          title="Wise Fee Calculator"
           lede="Estimate how much your recipient gets after Wise fees and exchange rate. Compare bank transfer and card payment deductions across USD, GBP, EUR, AED, CAD, and AUD to PKR, INR, BDT, NPR, LKR, and PHP."
         />
         <div className="mt-3">

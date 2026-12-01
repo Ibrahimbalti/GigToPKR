@@ -154,10 +154,10 @@ export const posts: Article[] = [
   }),
   post({
     slug: "how-to-receive-international-payments",
-    title: "How Freelancers Receive International Payments (Bank, Wise, Payoneer)",
+    title: "How to Receive International Payments",
     description:
-      "Practical guide on how freelancers receive international payments from Fiverr, Upwork, and direct clients via Wise, Payoneer, and local bank transfers.",
-    h1: "How Freelancers Can Receive International Payments (Wise, Payoneer & Bank)",
+      "A clear path from a foreign client or marketplace to your bank, without assuming one provider works for everyone.",
+    h1: "How can freelancers receive international payments?",
     excerpt:
       "Marketplace balance, payout provider, and bank credit are three steps. Each one can charge you.",
     directAnswer:
@@ -279,10 +279,10 @@ export const posts: Article[] = [
   post({
     slug: "how-to-withdraw-from-fiverr-to-a-bank",
     publishedAt: "2026-11-19",
-    title: "How to Withdraw Money from Fiverr to Your Bank (Fees & Rate Guide)",
+    title: "Withdraw Fiverr Earnings to Your Bank",
     description:
-      "Step-by-step guide on how to withdraw money from Fiverr to a local bank account via Payoneer or direct transfer, including the 20% fee and exchange rate.",
-    h1: "How to Withdraw Money from Fiverr to Your Bank Account (Step-by-Step)",
+      "Follow a cleared Fiverr balance to your bank, and read the withdrawal fee on the confirmation screen before you accept it.",
+    h1: "How do you withdraw Fiverr earnings to your bank?",
     excerpt: "Clearance, a payout method, and the fee on the confirmation screen are three different steps.",
     directAnswer:
       "Wait until Fiverr marks the order as cleared, open the withdrawal methods on your account, and choose a method available for your destination. Fees, processing times, and conversion vary. Use the amount shown on the confirmation screen rather than assuming a fixed percentage. RealGigPay estimates a result; it does not move money.",
@@ -457,10 +457,10 @@ export const posts: Article[] = [
   post({
     slug: "payoneer-vs-direct-bank-transfer",
     publishedAt: "2026-11-19",
-    title: "Upwork $0.99 Direct to Local Bank vs Payoneer Fee Calculator",
+    title: "Payoneer vs Direct Bank Transfer",
     description:
-      "Compare Upwork's flat $0.99 Direct to Local Bank withdrawal fee against Payoneer's 2% withdrawal charge in PKR using the RealGigPay fee calculator.",
-    h1: "Upwork $0.99 Direct to Local Bank vs Payoneer Fee Calculator Guide",
+      "Compare a percentage withdrawal such as Payoneer with Upwork's flat $0.99 local-bank fee before you decide which route to model.",
+    h1: "How should freelancers compare Payoneer with a direct bank transfer?",
     excerpt: "One route is usually a percentage. The other can be a flat fee. They are not interchangeable lines in a spreadsheet.",
     directAnswer:
       "Payoneer-style bank withdrawals are priced as a percentage of the amount you send, and Payoneer's public range is about 1.2% to 4% depending on the corridor. Upwork's Direct to Local Bank is documented as a $0.99 flat fee. A fair comparison uses the same order, the same platform fee, and then only the payout fee you would actually pay. RealGigPay lets you type the percentage, switch on the flat dollar fee, and read both results in PKR.",

@@ -19,9 +19,9 @@ import { faqSchema } from "@/lib/seo/schema";
 export const revalidate = 1800;
 
 export const metadata: Metadata = buildMetadata({
-  title: "Fiverr & Upwork Fee Calculator — Take-Home Pay in PKR & USD",
+  title: "Fiverr & Upwork Fee Calculator — Take-Home Pay",
   description:
-    "RealGigPay is a free Fiverr and Upwork fee calculator to estimate your take-home pay in PKR and USD after Payoneer, Wise, and bank withdrawal fees.",
+    "RealGigPay is a free Fiverr, Upwork, Payoneer, Wise, and YouTube fee calculator. Estimate your real freelance take-home pay after platform and withdrawal fees.",
   path: "/",
 });
 

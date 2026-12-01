@@ -54,7 +54,7 @@ export async function Hero() {
           RealGigPay · Built for freelancers
         </p>
         <h1 className="mt-5 max-w-[14em] text-[clamp(2.15rem,3.5vw,3.25rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
-          RealGigPay: Fiverr &amp; Upwork Fee Calculator — Take-Home Pay in PKR &amp; USD
+          RealGigPay: Fiverr &amp; Upwork Fee Calculator — Know What You Keep After Fees
         </h1>
         <p className="text-gradient mt-3 text-[clamp(1.15rem,2vw,1.5rem)] font-semibold tracking-[-0.02em]">
           Your Freelance Income, Simplified.

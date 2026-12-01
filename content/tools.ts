@@ -6,10 +6,10 @@ const updatedAt = "2026-11-17";
 export const toolPages: ToolPage[] = [
   {
     path: "/fiverr-fee-calculator",
-    title: "Fiverr Fee & Seller Payout Calculator (20% Commission to PKR/USD)",
+    title: "Fiverr Fee & Seller Payout Calculator (20% Commission)",
     description:
-      "Estimate a Fiverr order in USD and PKR after the 20% platform commission and Payoneer or bank withdrawal fees. Add your own exchange rate for local take-home pay.",
-    h1: "Fiverr Fee & Seller Payout Calculator (20% Fee to PKR & USD)",
+      "Estimate a Fiverr order after the 20% platform assumption and a withdrawal percent you can edit. The result stays in the order currency until you add your own rate.",
+    h1: "Fiverr fee calculator",
     eyebrow: "20% platform assumption",
     directAnswer:
       "On a $100 Fiverr order this model deducts $20, then $1.60 at the 2% withdrawal assumption, and leaves $78.40. Fiverr's help center describes the 80% share. It does not describe the 2% withdrawal line. That line is ours. A local-currency rate is optional and is never filled in for you.",
@@ -65,10 +65,10 @@ export const toolPages: ToolPage[] = [
   },
   {
     path: "/upwork-fee-calculator",
-    title: "Upwork Fee & Freelancer Payout Calculator (0%–15% Fee to PKR/USD)",
+    title: "Upwork Fee & Freelancer Payout Calculator (0%–15% Fee)",
     description:
-      "Estimate an Upwork order in USD and PKR with a 0% to 15% service fee, Payoneer withdrawal percentage, or $0.99 Direct to Local Bank transfer.",
-    h1: "Upwork Fee & Freelancer Payout Calculator (0%–15% Fee to PKR & USD)",
+      "Estimate an Upwork order with a fee inside the published 0% to 15% range. This page does not include Fiverr.",
+    h1: "Upwork fee calculator",
     eyebrow: "10% contract assumption",
     directAnswer:
       "Upwork charges a contract-specific freelancer service fee from 0% to 15%. This page opens at 10% so a $500 billing becomes $450 after the platform line, before the withdrawal assumption. If your offer shows another percentage, change it. Direct to Local Bank is $0.99 per withdrawal and replaces the percent withdrawal. It assumes this order is the whole withdrawal.",
@@ -107,10 +107,10 @@ export const toolPages: ToolPage[] = [
   },
   {
     path: "/payoneer-fee-calculator",
-    title: "Fiverr & Upwork Payoneer Withdrawal Fee Calculator (USD to PKR)",
+    title: "Payoneer Withdrawal Fee & Exchange Rate Calculator",
     description:
-      "Calculate your Payoneer withdrawal fee and USD to PKR exchange rate after Fiverr (20%) or Upwork (0%–15%) platform fees. Compare real take-home pay.",
-    h1: "Fiverr & Upwork Payoneer Withdrawal Fee Calculator (USD to PKR)",
+      "See the rupee effect of a 2% withdrawal assumption after Fiverr or Upwork fees. Compare it with the fee on your Payoneer screen.",
+    h1: "Payoneer withdrawal calculator for freelancers",
     eyebrow: "2% withdrawal assumption",
     directAnswer:
       "The 2% line is calculated on the balance after the platform fee. On $80 left from a Fiverr-style $100 order, it is $1.60. Payoneer's public range for bank withdrawals is about 1.2% to 4%, and your confirmation screen is the actual fee. Use this page to see the shape of a percentage withdrawal, then replace the rate with the one Payoneer quotes.",
@@ -154,10 +154,10 @@ export const toolPages: ToolPage[] = [
   },
   {
     path: "/freelancer-income-calculator",
-    title: "Monthly Freelancer Income & Take-Home Pay Calculator (PKR & USD)",
+    title: "Monthly Freelancer Income & Take-Home Pay Calculator",
     description:
-      "Project your monthly freelancer income and take-home pay in PKR and USD after Fiverr, Upwork, and Payoneer withdrawal fees across multiple orders.",
-    h1: "Monthly Freelancer Income & Take-Home Pay Calculator (PKR & USD)",
+      "Project one freelance order or a month of similar orders in PKR from the same transparent assumptions.",
+    h1: "Freelancer income calculator",
     eyebrow: "One order, or a month of them",
     directAnswer:
       "Calculate one order, then multiply the estimated deposit by a whole number of similar orders. The monthly figure inherits every assumption: platform fee, 2% withdrawal, rate, and illustrative tax. It is not a salary. Orders in clearing, lost proposals, and business expenses are outside the multiplication.",
